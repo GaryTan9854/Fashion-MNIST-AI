@@ -64,10 +64,10 @@ if choice == 'y':
     model.load_state_dict(state_dict)
     print("✅ 載入成功！")
 else:
-    print("\n🚀 開始訓練時尚分析師 (預計 5 輪，因為衣服比數字難分辨)...")
+    print("\n🚀 開始訓練時尚分析師 (預計 9 輪，因為衣服比數字難分辨)...")
     optimizer = optim.Adam(model.parameters(), lr=0.001)
     
-    for epoch in range(1, 6): # 增加到 5 輪效果更好
+    for epoch in range(1, 9): # 增加到 9 輪效果更好
         model.train()
         start_time = time.time()
         running_loss = 0.0
